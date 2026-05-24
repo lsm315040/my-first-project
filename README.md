@@ -8,5 +8,13 @@
 
 ## 기능
 
-- 추가 예정
+- Git으로 버전 관리하기
+- GitHub에 코드 올리기
+- Pull Request로 변경사항 제안하기
 
+## 시작하는 방법
+
+```bash
+git clone https://github.com/lsm315040/my-first-project.git
+cd my-first-project
+```
